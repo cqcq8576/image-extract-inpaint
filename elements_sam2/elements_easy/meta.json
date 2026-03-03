@@ -1,0 +1,21 @@
+{
+  "source_image": "test_image_easy.png",
+  "image_size": {
+    "width": 1280,
+    "height": 1280
+  },
+  "elements": [
+    {
+      "file": "element_0000.png",
+      "bbox": [
+        452,
+        100,
+        846,
+        1163
+      ],
+      "score": 0.9448540806770325,
+      "area": 293167,
+      "stability": 0.9698629379272461
+    }
+  ]
+}

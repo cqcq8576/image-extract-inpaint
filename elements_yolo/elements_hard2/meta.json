@@ -1,0 +1,22 @@
+{
+  "source_image": "test_image_hard2.png",
+  "image_size": {
+    "width": 1120,
+    "height": 761
+  },
+  "elements": [
+    {
+      "file": "element_0000.png",
+      "bbox": [
+        171,
+        132,
+        1032,
+        446
+      ],
+      "score": 0.8279294967651367,
+      "area": 98186,
+      "class_id": 0,
+      "class_name": "person"
+    }
+  ]
+}

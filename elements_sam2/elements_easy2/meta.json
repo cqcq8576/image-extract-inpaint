@@ -1,0 +1,57 @@
+{
+  "source_image": "test_image_easy2.png",
+  "image_size": {
+    "width": 944,
+    "height": 767
+  },
+  "elements": [
+    {
+      "file": "element_0000.png",
+      "bbox": [
+        186,
+        58,
+        509,
+        279
+      ],
+      "score": 0.9768688082695007,
+      "area": 35040,
+      "stability": 0.9792584776878357
+    },
+    {
+      "file": "element_0001.png",
+      "bbox": [
+        249,
+        574,
+        342,
+        669
+      ],
+      "score": 0.9666920900344849,
+      "area": 5750,
+      "stability": 0.9595907926559448
+    },
+    {
+      "file": "element_0002.png",
+      "bbox": [
+        652,
+        169,
+        753,
+        279
+      ],
+      "score": 0.9622884392738342,
+      "area": 5999,
+      "stability": 0.968940019607544
+    },
+    {
+      "file": "element_0003.png",
+      "bbox": [
+        186,
+        166,
+        507,
+        337
+      ],
+      "score": 0.9513879418373108,
+      "area": 17845,
+      "stability": 0.9416884183883667
+    }
+  ]
+}

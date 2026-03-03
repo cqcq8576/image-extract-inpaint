@@ -1,0 +1,35 @@
+{
+  "source_image": "test_image_easy3.png",
+  "image_size": {
+    "width": 474,
+    "height": 354
+  },
+  "elements": [
+    {
+      "file": "element_0000.png",
+      "bbox": [
+        330,
+        63,
+        393,
+        339
+      ],
+      "score": 0.5214630961418152,
+      "area": 17221,
+      "class_id": 75,
+      "class_name": "vase"
+    },
+    {
+      "file": "element_0001.png",
+      "bbox": [
+        55,
+        93,
+        147,
+        333
+      ],
+      "score": 0.28580722212791443,
+      "area": 17184,
+      "class_id": 75,
+      "class_name": "vase"
+    }
+  ]
+}

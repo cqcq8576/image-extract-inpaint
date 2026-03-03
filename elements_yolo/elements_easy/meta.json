@@ -1,0 +1,22 @@
+{
+  "source_image": "test_image_easy.png",
+  "image_size": {
+    "width": 1280,
+    "height": 1280
+  },
+  "elements": [
+    {
+      "file": "element_0000.png",
+      "bbox": [
+        452,
+        100,
+        849,
+        1163
+      ],
+      "score": 0.283725768327713,
+      "area": 299977,
+      "class_id": 12,
+      "class_name": "parking meter"
+    }
+  ]
+}
